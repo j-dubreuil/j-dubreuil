@@ -103,11 +103,11 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 
 /* Recommandations */
 .avis{background:var(--bleu-clair)}
-.avis-liste{margin-top:44px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px clamp(40px,6vw,88px)}
+.avis-liste{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(32px,4vw,56px)}
 .avis figure{margin:0;display:grid;gap:22px;align-content:start}
-.avis blockquote{margin:0;font:600 clamp(1.35rem,2vw,1.6rem)/1.35 var(--titre)}
-.avis .cliente{grid-column:1/-1;padding-bottom:48px;border-bottom:1px solid #a9b9e6}
-.avis .cliente blockquote{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.25;max-width:34em}
+.avis blockquote{margin:0;font:600 1.35rem/1.35 var(--titre)}
+.avis .principal{grid-column:1/-1;padding-bottom:48px;border-bottom:1px solid #a9b9e6}
+.avis .principal blockquote{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.25;max-width:34em}
 
 /* Parcours */
 .parcours{margin-top:44px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:56px clamp(40px,6vw,88px);align-items:start}
