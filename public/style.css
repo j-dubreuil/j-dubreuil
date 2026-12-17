@@ -47,6 +47,12 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 .presentation{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:8px 64px;align-items:start;margin-top:22px}
 .presentation .intro{margin-top:0}
 .presentation .actions{margin-top:0}
+.moi{display:flex;gap:26px;align-items:center}
+.moi figure{margin:0;flex:none}
+.moi img,.portrait{display:block;height:auto;border-radius:50%;border:5px solid #fff}
+.moi img{width:132px}
+.moi figcaption{display:none}
+.portrait{width:190px;margin-bottom:28px}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:28px}
 .actions>a:not(.bouton){padding-block:12px;font-weight:500}
 .conditions{margin-top:18px;font-weight:500;color:#dfe8ff}
@@ -165,6 +171,11 @@ fieldset{border:0;margin:0;padding:0}
   .plan-mobile{display:block;max-width:430px;margin-inline:auto}
 }
 @media(max-width:640px){
+  .moi{display:block}
+  .moi figure{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+  .moi img{width:84px;border-width:4px}
+  .moi figcaption{display:block;line-height:1.4}
+  .portrait{display:none}
   .entete{padding-block:10px}
   .entete nav{display:none}
   .actions{display:grid;gap:8px}
